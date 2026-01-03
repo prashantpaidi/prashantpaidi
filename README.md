@@ -44,14 +44,9 @@
 
 # 📊 GitHub Stats:
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=prashantpaidi&theme=default&hide_border=false&include_all_commits=true&count_private=true&show_icons=true" alt="stats" />
-</p>
-<p align="center">
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=prashantpaidi&theme=default&hide_border=false" alt="streak" />
 </p>
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prashantpaidi&theme=default&hide_border=false&include_all_commits=true&count_private=true&layout=compact" alt="languages" />
-</p>
+
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=prashantpaidi&limit=5&theme=flat&combine_all_yearly_contributions=true)
