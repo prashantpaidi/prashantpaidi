@@ -42,14 +42,3 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 
-# 📊 GitHub Stats:
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=prashantpaidi&theme=default&hide_border=false" alt="streak" />
-</p>
-
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=prashantpaidi&limit=5&theme=flat&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=prashantpaidi&icon=0&color=1)](https://visitcount.itsvg.in)
